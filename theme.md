@@ -37,21 +37,30 @@ profile:
     follow: https://github.com/iamxcc/
 ```
 **enabled:** 是否开启该功能
+
 **avatar:** 头像图片路径
+
 **gavatar:** enter your Gravatar email address to enable Gavatar, this will override your avatar configuration
+
 **author:** 博主名字
+
 **author_title:** 简介
+
 **location:** 博主位置
 
 ### Highlight
 Artist支持60多种代码高亮主题。你可以去`theme/artist/source/css/_highlight`文件夹下去选择一种。
+
 `highlight: tomorrow`
 
 ### Thumbnail
 `thumbnail: true`
 控制文章是否显示缩略图
+
 那么怎么添加缩略图呢？
+
 你可以在你文章的`front-matter`处添加如下图像路径即可
+
 ```markkdown
 title: Hello World
 date: 2016/8/7 20:46:25
@@ -59,11 +68,13 @@ date: 2016/8/7 20:46:25
 ---
 ```
 ###Favicon
-添加网站图标
-favicon: favicon.png
+添加网站图标,比如：
+
+`favicon: favicon.png`
 
 ### Social Links
 添加个人网站信息，左侧`github`和`V2EX`为显示的名字，对应的是网站地址。
+
 ```yml
 social_links:
     github: https://github.com/iamxcc/hexo-theme-artist
@@ -71,6 +82,7 @@ social_links:
 ```
 ### Social Icon
 与social links结合，定义个人网站的图标，由于artist使用的图标库是awesomefont，所以可以去官网挑选。
+
 比如是`github`，则对应的是`fa-github`
 ```
 social_icons:
