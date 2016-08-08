@@ -55,15 +55,9 @@ widgets:
 
 # Series
 series:
-    Sublime:
-        image_url: http://7xveyh.com1.z0.glb.clouddn.com/sublime-text-mastery.jpg
-        title: 优雅的Sublime
-    LeetCode: 
-        image_url: http://7xveyh.com1.z0.glb.clouddn.com/2013111315172517727.jpg
-        title: LeetCode题解
-    算法: 
-        image_url: http://7xveyh.com1.z0.glb.clouddn.com/2016080413315664241_640x360.jpeg
-        title: 有趣的算法
+    #Sublime:
+        #image_url: #your series image url
+        #title: # series标题
 
 # Search
 search:
@@ -74,7 +68,7 @@ search:
 # Comment
 comment:
     disqus: # enter disqus shortname here
-    duoshuo: iamccx # enter duoshuo shortname here
+    duoshuo: # enter duoshuo shortname here
     youyan: # enter youyan uid here
 
 # Share
@@ -83,7 +77,7 @@ share: default # options: jiathis, bdshare, addtoany, default
 # Plugins
 plugins:
     fancybox: true # options: true, false
-    google_analytics: #UA-82072441-1 # enter the tracking ID for your Google Analytics
+    google_analytics: # enter the tracking ID for your Google Analytics
     google_site_verification: # enter Google site verification code
     baidu_analytics: true # enter Baidu Analytics hash key
 
