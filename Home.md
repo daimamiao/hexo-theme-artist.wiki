@@ -3,7 +3,7 @@ The blog theme you may fall in love with, coming to Hexo.
 - [配置](https://github.com/iamxcc/hexo-theme-artist/wiki/configuration)
   - [主题](https://github.com/iamxcc/hexo-theme-artist/wiki/theme)
   - [挂件](https://github.com/iamxcc/hexo-theme-artist/wiki/widgets)
-  - [搜索](https://github.com/iamxcc/hexo-theme-artist/wiki/search)
+  - [搜索](https://github.com/iamxcc/hexo-theme-artist/wiki/搜索)
   - [评论](https://github.com/iamxcc/hexo-theme-artist/wiki/comment)
   - [vendors](https://github.com/iamxcc/hexo-theme-artist/wiki/vendors)
   - [mathjax](https://github.com/iamxcc/hexo-theme-artist/wiki/mathjax)
