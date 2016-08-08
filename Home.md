@@ -1,0 +1,11 @@
+The blog theme you may fall in love with, coming to Hexo.
+- [安装](https://github.com/iamxcc/hexo-theme-artist/wiki/installation)
+- [配置](https://github.com/iamxcc/hexo-theme-artist/wiki/installation)
+  - [主题](https://github.com/iamxcc/hexo-theme-artist/wiki/installation)
+  - [Widgets](https://github.com/iamxcc/hexo-theme-artist/wiki/installation)
+  - [搜索](https://github.com/iamxcc/hexo-theme-artist/wiki/installation)
+  - [评论](https://github.com/iamxcc/hexo-theme-artist/wiki/installation)
+  - [分享](https://github.com/iamxcc/hexo-theme-artist/wiki/installation)
+  - [插件](https://github.com/iamxcc/hexo-theme-artist/wiki/installation)
+  - [Miscellaneous](https://github.com/iamxcc/hexo-theme-artist/wiki/installation)
+- [FAQ](https://github.com/iamxcc/hexo-theme-artist/wiki/installation)
