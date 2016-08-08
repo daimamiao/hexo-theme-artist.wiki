@@ -86,6 +86,6 @@ social_links:
 比如是`github`，则对应的是`fa-github`
 ```
 social_icons:
-        github: github
-        V2EX: codepen
+    github: github
+    V2EX: codepen
 ```
