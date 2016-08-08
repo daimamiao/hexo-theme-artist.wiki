@@ -4,7 +4,7 @@ The blog theme you may fall in love with, coming to Hexo.
   - [主题](https://github.com/iamxcc/hexo-theme-artist/wiki/theme)
   - [挂件](https://github.com/iamxcc/hexo-theme-artist/wiki/widgets)
   - [搜索](https://github.com/iamxcc/hexo-theme-artist/wiki/搜索)
-  - [评论](https://github.com/iamxcc/hexo-theme-artist/wiki/comment)
+  - [评论](https://github.com/iamxcc/hexo-theme-artist/wiki/评论)
   - [vendors](https://github.com/iamxcc/hexo-theme-artist/wiki/vendors)
   - [mathjax](https://github.com/iamxcc/hexo-theme-artist/wiki/mathjax)
 - [FAQ](https://github.com/iamxcc/hexo-theme-artist/wiki/FAQ)
