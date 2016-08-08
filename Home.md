@@ -5,6 +5,6 @@ The blog theme you may fall in love with, coming to Hexo.
   - [挂件](https://github.com/iamxcc/hexo-theme-artist/wiki/widgets)
   - [搜索](https://github.com/iamxcc/hexo-theme-artist/wiki/search)
   - [评论](https://github.com/iamxcc/hexo-theme-artist/wiki/comment)
-  - [插件](https://github.com/iamxcc/hexo-theme-artist/wiki/plugins)
-  - [Miscellaneous](https://github.com/iamxcc/hexo-theme-artist/wiki/installation)
+  - [vendors](https://github.com/iamxcc/hexo-theme-artist/wiki/vendors)
+  - [mathjax](https://github.com/iamxcc/hexo-theme-artist/wiki/mathjax)
 - [FAQ](https://github.com/iamxcc/hexo-theme-artist/wiki/FAQ)
